@@ -1,1 +1,4 @@
 Cars are vehicles powered by petrol or diesel engines for transportation.
+
+Electronic Cars use rechargeable batteries and electric motors for transportation.
+
