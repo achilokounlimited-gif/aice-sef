@@ -1,5 +1,5 @@
-Grace Abah - Frontend
+Adesina Olagunj - Frontend
 
-Amos Gabriel - Backend
+Goodnews Uche - Backend
 
-Precious John - DevOps
+uOmonowo Israel - DevOps
