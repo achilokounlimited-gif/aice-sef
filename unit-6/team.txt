@@ -1,5 +1,5 @@
-Moses Olagunj - Frontend Developer.
+Moses Olagunj - Frontend Developer
 
-Abah Uche - Backend Developer.
+Gabriel Uche - Backend Developer
 
-Amos Israel - DevOps Developer.
+Amos Israel - DevOps Developer
